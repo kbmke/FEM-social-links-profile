@@ -17,46 +17,24 @@
 
 html {
   font-family: "Inter", sans-serif;
+  width: 100%;
+  height: 100vh;
+  font-size: 14px;
 }
 /* EFFECTS ALL ELEMENTS */
 
-body {
-  width: 100%;
-  height: 100vh;
-}
-/* EFFECTS BODY ELEMENTS */
+/*PLACE ALL CLASS FORMATTING BELOW HERE*/
 
-.abs {
-  position: absolute;
-}
-/* GIVES ELEMENTS ABSOLUTE POSITION */
-
-.rel {
-  position: relative;
-}
-/* GIVES ELEMENTS RELATIVE POSITION */
-
-.flexr {
-  display: flex;
-  flex-direction: row;
-}
-/* MAKES A FLEX ROW */
-
-.flexc {
-  display: flex;
-  flex-direction: column;
-}
-/* MAKES A FLEX COLUMN */
-
-.fcenter {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-/* MAKES FLEX ELEMENTS CENTERED */
-
+  .attribution {
+    color: var(--main-txt-clr);
+    font-size: 11px;
+    text-align: center;
+  }
+  .attribution a {
+    color: hsl(228, 45%, 44%);
+  }
+/* EFFECTS ALL CLASSES */
 :root {
-  font-size: 14px;
   --location-clr: hsl(75, 94%, 57%);
   --actv-clr: hsl(75, 94%, 57%);
   --main-txt-clr: hsl(0, 0%, 100%);
@@ -148,69 +126,6 @@ body {
 }
 @media only screen and (min-width: 550px) and (max-width: 1440px) {
   /* CHANGES SETTINGS AT 550px SCREEN SIZE TO 1440px SCREEN SIZE */
-  body {
-    width: 100%;
-    height: 100vh;
-    background-color: var(--bg-clr);
-  }
-  .card {
-    width: 70%;
-    background-color: var(--card-clr);
-    margin: 6rem auto;
-    padding: 2.5rem;
-    text-align: center;
-    border-radius: 0.7rem;
-  }
-  .wrapper img {
-    width: 9rem;
-    border-radius: 50%;
-    margin: 0 auto;
-  }
-  .name {
-    text-align: center;
-    color: var(--main-txt-clr);
-    font-size: 3rem;
-    margin: 1rem auto;
-    font-weight: 700;
-  }
-  .location {
-    color: var(--location-clr);
-    text-align: center;
-    font-size: 1.7rem;
-    margin: 1.5rem auto;
-    font-weight: 600;
-  }
-  .user-bio {
-    color: var(--main-txt-clr);
-    text-align: center;
-    font-size: 1rem;
-    margin: 3rem auto;
-  }
-  li {
-    text-decoration: none;
-    margin: 1rem auto;
-    padding: 2rem;
-    border-radius: 0.7rem;
-    background-color: var(--btn-bg);
-    /* font-weight: 600; */
-  }
 
-  .btn {
-    color: var(--main-txt-clr);
-    /* background-color: var(--btn-bg); */
-    font-weight: 600;
-    text-align: center;
-    font: 1rem;
-    margin: 1rem auto;
-    text-decoration: none;
-  }
 
-  .attribution {
-    color: var(--main-txt-clr);
-    font-size: 11px;
-    text-align: center;
-  }
-  .attribution a {
-    color: hsl(228, 45%, 44%);
-  }
 }
