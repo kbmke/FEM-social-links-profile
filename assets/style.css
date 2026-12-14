@@ -28,11 +28,11 @@ html {
 .card {
   background-color: pink;
 /* background-color: var(--card-clr); */
-margin: 8rem auto;
-width: 23rem;
-height: 40rem;  
+margin: 12rem auto;
+width: 28rem;
+height: 44rem;  
 border-radius: 10px; 
-padding: 1.9rem;
+padding: 2rem;
 }
 .avatar_wrapper {
   display: flex;
@@ -70,6 +70,7 @@ padding: 1.9rem;
   margin: 1.7rem auto;
   width: 20rem;
   text-decoration: none;
+  padding: 1rem;
  }
 .social_link {
   margin: .5rem auto;
